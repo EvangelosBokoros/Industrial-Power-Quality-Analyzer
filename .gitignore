@@ -1,0 +1,30 @@
+# Python environments
+.venv/
+venv/
+
+# Python cache / test cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build artifacts
+build/
+dist/
+
+# Temporary files
+*.log
+~$*.xlsx
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+
+# Generated Excel/CSV files are ignored by default
+*.xlsx
+*.csv
+
+# Only the intended public synthetic demonstration files are tracked
+!examples/standard_measurement.csv
+!examples/high_thd_measurement_X2.csv
+!examples/standard_analysis_output.xlsx
+!examples/high_thd_analysis_output.xlsx
