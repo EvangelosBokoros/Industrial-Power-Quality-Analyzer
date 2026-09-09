@@ -2,7 +2,7 @@
 
 **A Windows-ready engineering automation tool I independently conceived and developed to transform electrical measurement exports into analysis-ready Excel workbooks.**
 
-The Analyzer originated from a problem I experienced first-hand while working as a field engineer at Senerqon. I was one of the engineers visiting industrial facilities, collecting electrical measurements with Fluke equipment, and then preparing those recordings for power-quality analysis and the evaluation of potential energy-efficiency interventions.
+The Analyzer originated from a problem I experienced first-hand while working as a field engineer at my former employer. I was one of the engineers visiting industrial facilities, collecting electrical measurements with Fluke equipment, and then preparing those recordings for power-quality analysis and the evaluation of potential energy-efficiency interventions.
 
 That preparation involved repetitive manual work: interpreting and cleaning recorder exports, applying measurement corrections and scaling factors, calculating engineering summaries, building charts, and preparing additional harmonic analysis when required. The datasets could also be substantial; one historical reference recording used in this portfolio validation produces a workbook containing **6,202 rows and 93 columns**.
 
@@ -28,7 +28,7 @@ conditional harmonic diagnostics
 analysis-ready Excel workbook
 ```
 
-This repository is an independently maintained professional portfolio presentation of that work. It is not an official Senerqon software release.
+This repository is an independently maintained professional portfolio presentation of that work. It is not an official software release of my former employer.
 
 ---
 
@@ -756,7 +756,7 @@ The public repository does **not** include:
 - customer measurement datasets;
 - factory-identifying measurement files;
 - private industrial workbooks;
-- internal Senerqon communications;
+- internal company communications;
 - credentials;
 - private local build artifacts.
 
@@ -766,7 +766,7 @@ The example measurement files are synthetic and exist specifically to demonstrat
 
 # Professional context and ownership
 
-The original Analyzer was independently conceived and developed by me end to end during my work at Senerqon.
+The original Analyzer was independently conceived and developed by me end to end during my work for my former employer.
 
 I was not approaching the workflow only as a software developer looking from the outside. I was one of the field engineers performing the work, which meant I experienced the repetitive preparation problem directly and could identify where automation would create the most value.
 
@@ -786,7 +786,7 @@ On larger projects, this automation removed a preparation workload that could ot
 
 For public portfolio presentation, I later reorganized the active implementation into testable modules, added automated tests and synthetic demonstration scenarios, and validated the refactor directly against the original professional executable.
 
-The portfolio repository is independently maintained and is not presented as an official Senerqon software release.
+The portfolio repository is independently maintained and is not presented as an official software release of my former employer.
 
 ---
 

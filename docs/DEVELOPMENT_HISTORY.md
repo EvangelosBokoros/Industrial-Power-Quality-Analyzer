@@ -2,7 +2,7 @@
 
 ## Project origin
 
-The Analyzer originated from a problem I experienced first-hand while working as a field engineer at Senerqon.
+The Analyzer originated from a problem I experienced first-hand while working as a field engineer at my former employer.
 
 I was one of the engineers visiting industrial facilities, collecting electrical measurements with Fluke equipment, and then preparing the resulting recorder exports for power-quality analysis and the evaluation of potential energy-efficiency interventions.
 
@@ -26,7 +26,7 @@ On larger projects, the manual preparation workflow could consume **dozens of en
 
 The application was also packaged as a standalone Windows executable so engineers could use it on ordinary work computers without installing Python or maintaining a development environment.
 
-This repository is an independently maintained professional portfolio presentation of that engineering work. It is not an official Senerqon software release.
+This repository is an independently maintained professional portfolio presentation of that engineering work. It is not an official software release of my former employer.
 
 ---
 
